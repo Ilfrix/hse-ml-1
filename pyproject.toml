@@ -1,11 +1,7 @@
 [project]
-name = "1"
+name = "hse-ml-1"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "Vyacheslav", email = "qwe@rty.com" }
-]
+description = "Car price prediction Streamlit app"
 requires-python = ">=3.12"
 dependencies = [
     "matplotlib>=3.11.2",
@@ -15,13 +11,3 @@ dependencies = [
     "seaborn>=0.13.2",
     "streamlit>=1.68.0",
 ]
-
-[project.scripts]
-1 = "_1:main"
-
-[tool.uv.build-backend]
-module-name = "_1"
-
-[build-system]
-requires = ["uv_build>=0.14.0,<0.15.0"]
-build-backend = "uv_build"
