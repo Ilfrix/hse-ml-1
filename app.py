@@ -3,17 +3,16 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-import pickle
 import joblib
 
 st.set_page_config(page_title="Car Price Predictor", layout="wide")
 st.title("Прогноз цены автомобиля")
 
 @st.cache_resource
-def load_model(path="model.pkl"):
+def load_model(path="model.pickle"):
     return joblib.load(path)
 
-model = load_model("model_ridge_pipeline.pkl")
+model = load_model("model_ridge_pipeline.pickle")
 
 
 
